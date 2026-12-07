@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Numba cache
+*.nbi
+*.nbc
+
+# Large motion libraries (regenerate with tools/generate_motion_library.py)
+motion_libraries/*.pkl
+!motion_libraries/motion_library.pkl
+!motion_libraries/Dodge_Charger.pkl
+
+# Generated text dumps / outputs
+Text_Motion_Library.txt
+outputs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

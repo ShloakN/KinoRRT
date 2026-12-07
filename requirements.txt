@@ -1,0 +1,5 @@
+numpy>=1.24,<2.3   # numba currently requires NumPy <= 2.2
+scipy>=1.10
+matplotlib>=3.7
+numba>=0.58
+tqdm>=4.65         # only for tools/generate_motion_library.py
